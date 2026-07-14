@@ -1,0 +1,10 @@
+node_modules/
+dist/
+vendor/
+.env
+*.tsbuildinfo
+/frontend/vite.config.js
+/frontend/vite.config.d.ts
+*.log
+.DS_Store
+Thumbs.db
